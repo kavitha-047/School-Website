@@ -1,0 +1,41 @@
+@import "tailwindcss";
+
+@theme {
+  --color-school-navy: #002147;
+  --color-school-navy-light: #003366;
+  --color-school-yellow: #FFD700;
+  --color-school-yellow-light: #FFE44D;
+  --color-school-white: #FFFFFF;
+  --color-school-gray: #F5F7FA;
+  --color-school-text: #333333;
+  --color-school-text-light: #666666;
+  
+  --font-sans: "Inter", "Roboto", sans-serif;
+}
+
+/* Custom base styles */
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-sans);
+  color: var(--color-school-text);
+  background-color: var(--color-school-white);
+  overflow-x: hidden;
+}
+
+/* Modern clean scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: var(--color-school-gray); 
+}
+::-webkit-scrollbar-thumb {
+  background: var(--color-school-navy); 
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-school-navy-light); 
+}
